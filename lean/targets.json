@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234621-F201-FinitelyManyBinomialCoefficientsWithDeficiencyAboveOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "029e3656885cc366eab6f2cc885452c37af8a89315c2a0fd810a69f56e768e0b",
+      "source": {
+        "revision": "35de27755d186070dd82f0ca576a7adbe896e2a3",
+        "path": "README.md",
+        "sha256": "89a76477ffa801010df2061332fda61808b5f144c40c31b798976fe51f8d9796",
+        "authors": [
+          "P. Erdős",
+          "C. B. Lacampagne",
+          "J. L. Selfridge"
+        ],
+        "locator": "Printed page 3, problem 86:18, the question about whether there are only finitely many binomial coefficients of deficiency greater than one, immediately before the final question. The definition appears in Acta Arithmetica 49 (1988), Section 2, printed page 522, immediately before Remark 11.",
+        "prior_credit": "P. Erdős, C. B. Lacampagne and J. L. Selfridge posed the question at the 1986 problem session and gave the definition in their 1988 paper.\nP. Erdős、C. B. Lacampagne 和 J. L. Selfridge 在 1986 年会议的问题讨论会上提出此问，并在 1988 年发表的论文中给出了亏数的定义。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there only finitely many distinct index pairs $(n,k)$ for which the binomial coefficient $\\binom{n}{k}$ has defined deficiency and $d(n,k)>1$?",
+          "title": "Are there only finitely many binomial coefficients of deficiency greater than one? (Erdős Problem 1093, part two)",
+          "value": "This asks whether the index pairs with at least two numerator terms having only small prime factors form a finite set when the binomial coefficient has no small prime factors."
+        },
+        "zh": {
+          "statement": "使二项式系数 $\\binom{n}{k}$ 的亏数有定义且 $d(n,k)>1$ 的不同索引对 $(n,k)$ 是否只有有限多个？",
+          "title": "亏数严格大于一的二项式系数是否只有有限多个？（埃尔德什问题 1093，第二问）",
+          "value": "这个问题考察是否只有有限多组索引，使二项式系数没有小素因子，同时分子连乘项中至少有两项的素因子全是小素数。"
+        }
+      }
+    }
+  }
 }
